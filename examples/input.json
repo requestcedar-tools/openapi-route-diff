@@ -1,0 +1,17 @@
+{
+  "before": {
+    "paths": {
+      "/pets": {
+        "get": {}
+      }
+    }
+  },
+  "after": {
+    "paths": {
+      "/pets": {
+        "get": {},
+        "post": {}
+      }
+    }
+  }
+}
